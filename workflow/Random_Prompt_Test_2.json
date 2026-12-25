@@ -1,0 +1,1662 @@
+{
+  "id": "888b624d-e40e-4bde-9a8b-13af9da89f7c",
+  "revision": 0,
+  "last_node_id": 50,
+  "last_link_id": 79,
+  "nodes": [
+    {
+      "id": 27,
+      "type": "Preview Image [RvTools]",
+      "pos": [
+        821,
+        -109
+      ],
+      "size": [
+        449,
+        729
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "cac349590dafec35997fc4aa2a937567a2fa37fe",
+        "Node name for S&R": "Preview Image [RvTools]"
+      },
+      "widgets_values": [
+        -1
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 21,
+      "type": "Image Style [RvTools]",
+      "pos": [
+        821,
+        661
+      ],
+      "size": [
+        270,
+        82
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 31
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            32
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "cac349590dafec35997fc4aa2a937567a2fa37fe",
+        "Node name for S&R": "Image Style [RvTools]"
+      },
+      "widgets_values": [
+        "hudson",
+        false
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 35,
+      "type": "String Multiline [RvTools]",
+      "pos": [
+        -1139,
+        -69
+      ],
+      "size": [
+        269,
+        209
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": false
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            48,
+            61
+          ]
+        }
+      ],
+      "title": "Prefix (1)",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "69d500dc99a1a5020b3f315ec4499b20144813c1",
+        "Node name for S&R": "String Multiline [RvTools]",
+        "aux_id": "Rvage0815/ComfyUI-RvTools_v2",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "masterpiece, best quality, nails, face, portrait, realistic,"
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 37,
+      "type": "Prompt Environment [RvTools]",
+      "pos": [
+        -319,
+        -69
+      ],
+      "size": [
+        259,
+        229
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 75
+        }
+      ],
+      "outputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "links": [
+            52,
+            60
+          ]
+        }
+      ],
+      "title": "Prompt Environment (5)",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "cac349590dafec35997fc4aa2a937567a2fa37fe",
+        "Node name for S&R": "Prompt Environment [RvTools]"
+      },
+      "widgets_values": [
+        "Random",
+        "Random",
+        "Random",
+        "Random",
+        "Random",
+        "Random",
+        0,
+        "fixed"
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 32,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -1139,
+        800
+      ],
+      "size": [
+        210.25,
+        88
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 64
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 42
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            67
+          ]
+        }
+      ],
+      "title": "CTE+",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.43",
+        "Node name for S&R": "CLIPTextEncode",
+        "widget_ue_connectable": {
+          "text": true
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 26,
+      "type": "easy showAnything",
+      "pos": [
+        -1499,
+        321
+      ],
+      "size": [
+        319,
+        489
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "anything",
+          "shape": 7,
+          "type": "*",
+          "link": 68
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.2",
+        "Node name for S&R": "easy showAnything"
+      },
+      "widgets_values": [
+        "masterpiece, best quality, nails, face, portrait, realistic,, mature woman,very long hair,messy hair,natural blonde,eyes visible through hair,white skin that glimmers like frost,cane,ballet slippers,, the face of a beautiful woman with fair skin, and long, straight white hair. She has green eyes and a subtle tasteful makeup look that accentuates her features, she wears a red form fitting lace underwear, skin press, her expression is naughty, moaning, half closed eyes, her head is slightly tilted back, she looks seductivly to the viewer, Chest Shot(MCU),eye-level shot,Wim Wenders,marc quinn,Erotic Photography,cinematic lighting,Chill Atmosphere,,Decopunk,, sunburst background,shower,nature,bus stop,camellia,white background"
+      ],
+      "shape": 1
+    },
+    {
+      "id": 25,
+      "type": "Preview Image [RvTools]",
+      "pos": [
+        341,
+        -109
+      ],
+      "size": [
+        449,
+        729
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 27
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "cac349590dafec35997fc4aa2a937567a2fa37fe",
+        "Node name for S&R": "Preview Image [RvTools]"
+      },
+      "widgets_values": [
+        -1
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 8,
+      "type": "VAEDecode",
+      "pos": [
+        91,
+        661
+      ],
+      "size": [
+        219,
+        49
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 20,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 7
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            27,
+            31
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": [],
+      "shape": 1
+    },
+    {
+      "id": 41,
+      "type": "String Multiline [RvTools]",
+      "pos": [
+        -319,
+        441
+      ],
+      "size": [
+        259,
+        179
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            70
+          ]
+        }
+      ],
+      "title": "Negative Prompt",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "69d500dc99a1a5020b3f315ec4499b20144813c1",
+        "Node name for S&R": "String Multiline [RvTools]",
+        "aux_id": "Rvage0815/ComfyUI-RvTools_v2",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "bad quality, worst quality, lowres, jpeg artifacts, bad anatomy, bad hands, bad proportions, mutated, deformed, deformed hands, multiple views, signature, watermark, copyright, text, censored, ugly, broken, glowing eyes, glowing"
+      ],
+      "color": "#841e1e",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 33,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -958,
+        800
+      ],
+      "size": [
+        210,
+        88
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 65
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 73
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            66
+          ]
+        }
+      ],
+      "title": "CTE-",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.43",
+        "Node name for S&R": "CLIPTextEncode",
+        "widget_ue_connectable": {
+          "text": true
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 40,
+      "type": "Node Collector (rgthree)",
+      "pos": [
+        -559,
+        711
+      ],
+      "size": [
+        191.66665649414062,
+        186
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "Prefix (1)",
+          "type": "*",
+          "link": 48
+        },
+        {
+          "dir": 3,
+          "name": "Prompt Subject (2)",
+          "type": "*",
+          "link": 49
+        },
+        {
+          "dir": 3,
+          "name": "Wildcard Processor",
+          "type": "*",
+          "link": 77
+        },
+        {
+          "dir": 3,
+          "name": "Prompt Settings (4)",
+          "type": "*",
+          "link": 51
+        },
+        {
+          "dir": 3,
+          "name": "Prompt Environment (5)",
+          "type": "*",
+          "link": 52
+        },
+        {
+          "dir": 3,
+          "name": "Prompt Styler",
+          "type": "*",
+          "link": 72
+        },
+        {
+          "dir": 3,
+          "name": "Suffix (7)",
+          "type": "*",
+          "link": 54
+        },
+        {
+          "dir": 3,
+          "name": "",
+          "type": "*",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "dir": 4,
+          "name": "Output",
+          "type": "*",
+          "slot_index": 0,
+          "links": [
+            56
+          ]
+        }
+      ],
+      "title": "nodes",
+      "properties": {
+        "widget_ue_connectable": {}
+      },
+      "color": "#21a57a",
+      "bgcolor": "#0d9166",
+      "shape": 1
+    },
+    {
+      "id": 47,
+      "type": "Merge Strings v2 [RvTools]",
+      "pos": [
+        -587,
+        666
+      ],
+      "size": [
+        210,
+        138
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "string_1",
+          "shape": 7,
+          "type": "STRING",
+          "link": 61
+        },
+        {
+          "name": "string_2",
+          "shape": 7,
+          "type": "STRING",
+          "link": 71
+        },
+        {
+          "name": "string_3",
+          "shape": 7,
+          "type": "STRING",
+          "link": 63
+        },
+        {
+          "name": "string_4",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_5",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "links": [
+            42,
+            68
+          ]
+        }
+      ],
+      "title": "Add Pre/Appendix",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "06c6018870c8ce853f40313f8fac888c7a5f2c98",
+        "Node name for S&R": "Merge Strings v2 [RvTools]",
+        "aux_id": "r-vage/ComfyUI-RvTools_v2",
+        "widget_ue_connectable": {
+          "Delimiter": true
+        }
+      },
+      "widgets_values": [
+        ", "
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 46,
+      "type": "Merge Strings v2 (Large) [RvTools]",
+      "pos": [
+        -586,
+        634
+      ],
+      "size": [
+        210,
+        238
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "string_1",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_2",
+          "shape": 7,
+          "type": "STRING",
+          "link": 57
+        },
+        {
+          "name": "string_3",
+          "shape": 7,
+          "type": "STRING",
+          "link": 76
+        },
+        {
+          "name": "string_4",
+          "shape": 7,
+          "type": "STRING",
+          "link": 59
+        },
+        {
+          "name": "string_5",
+          "shape": 7,
+          "type": "STRING",
+          "link": 60
+        },
+        {
+          "name": "string_6",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_7",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_8",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_9",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_10",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "links": [
+            69
+          ]
+        }
+      ],
+      "title": "Concat Prompts",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "bc352e4e79494e5fdfeca71e1128ffb73a760ca1",
+        "Node name for S&R": "Merge Strings v2 (Large) [RvTools]"
+      },
+      "widgets_values": [
+        ", "
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 43,
+      "type": "Fast Bypasser (rgthree)",
+      "pos": [
+        -589,
+        598
+      ],
+      "size": [
+        259,
+        202
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "label": " ",
+          "name": "Prefix (1)",
+          "type": "*",
+          "link": 56
+        },
+        {
+          "dir": 3,
+          "label": " ",
+          "name": "",
+          "type": "*",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "dir": 4,
+          "label": " ",
+          "name": "OPT_CONNECTION",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Fast Bypasser",
+      "properties": {
+        "toggleRestriction": "default",
+        "widget_ue_connectable": {},
+        "collapse_connections": true
+      },
+      "color": "#366ca1",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 48,
+      "type": "Prompt Styler [Eclipse]",
+      "pos": [
+        -860,
+        530
+      ],
+      "size": [
+        259,
+        270
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text_positive",
+          "type": "STRING",
+          "link": 69
+        },
+        {
+          "name": "text_negative",
+          "shape": 7,
+          "type": "STRING",
+          "link": 70
+        }
+      ],
+      "outputs": [
+        {
+          "name": "text_positive",
+          "type": "STRING",
+          "links": [
+            71,
+            72
+          ]
+        },
+        {
+          "name": "text_negative",
+          "type": "STRING",
+          "links": [
+            73
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyUI_Eclipse",
+        "ver": "329025a012f4796e8d887fb222566f7113992509",
+        "Node name for S&R": "Prompt Styler [Eclipse]"
+      },
+      "widgets_values": [
+        "tag_based",
+        "base",
+        0,
+        false,
+        3,
+        true,
+        true,
+        false
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": "box"
+    },
+    {
+      "id": 36,
+      "type": "Prompt Subject [RvTools]",
+      "pos": [
+        -1139,
+        181
+      ],
+      "size": [
+        269,
+        586
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 44
+        }
+      ],
+      "outputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "links": [
+            49,
+            57
+          ]
+        }
+      ],
+      "title": "Prompt Subject (2)",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "cac349590dafec35997fc4aa2a937567a2fa37fe",
+        "Node name for S&R": "Prompt Subject [RvTools]"
+      },
+      "widgets_values": [
+        "None",
+        "mature woman",
+        "None",
+        "None",
+        "None",
+        "None",
+        "very long hair",
+        "messy hair",
+        "None",
+        "Random",
+        "None",
+        "eyes visible through hair",
+        "None",
+        "None",
+        "Random",
+        "open clothes",
+        "None",
+        "tattoo",
+        "Random",
+        "Random",
+        0,
+        -1102024988235468,
+        "randomize"
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 49,
+      "type": "Wildcard Processor [Eclipse]",
+      "pos": [
+        -859,
+        -69
+      ],
+      "size": [
+        259,
+        549
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "processed_text",
+          "type": "STRING",
+          "links": [
+            76,
+            77
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyUI_Eclipse",
+        "ver": "329025a012f4796e8d887fb222566f7113992509",
+        "Node name for S&R": "Wildcard Processor [Eclipse]"
+      },
+      "widgets_values": [
+        "the face of a beautiful woman with fair skin, and long, {straight|messy|wavy} {blonde|white|red|black} hair. She has {blue|green|grey|brown} eyes and a {subtle tasteful|dark} makeup look that accentuates her features, she wears a {red|white|black|pink} form fitting {dress|suit|bikini|lace underwear}, skin press, her expression is naughty, moaning, half closed eyes, her head is slightly tilted back, she looks seductivly to the viewer",
+        "the face of a beautiful woman with fair skin, and long, straight white hair. She has green eyes and a subtle tasteful makeup look that accentuates her features, she wears a red form fitting lace underwear, skin press, her expression is naughty, moaning, half closed eyes, her head is slightly tilted back, she looks seductivly to the viewer",
+        "populate",
+        "Select a Wildcard",
+        219676773285582,
+        "",
+        "",
+        ""
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": "box"
+    },
+    {
+      "id": 4,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        -1499,
+        -109
+      ],
+      "size": [
+        319,
+        99
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            1
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 1,
+          "links": [
+            64,
+            65
+          ]
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 2,
+          "links": [
+            8
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "Node name for S&R": "CheckpointLoaderSimple"
+      },
+      "widgets_values": [
+        "illustrious/animij_v8.safetensors"
+      ],
+      "shape": 1
+    },
+    {
+      "id": 5,
+      "type": "EmptyLatentImage",
+      "pos": [
+        -1499,
+        161
+      ],
+      "size": [
+        319,
+        109
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 78
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 79
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            2
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        832,
+        1216,
+        1
+      ],
+      "shape": 1
+    },
+    {
+      "id": 34,
+      "type": "Seed (rgthree)",
+      "pos": [
+        -319,
+        661
+      ],
+      "size": [
+        259,
+        139
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": false
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "dir": 4,
+          "name": "SEED",
+          "shape": 3,
+          "type": "INT",
+          "slot_index": 0,
+          "links": [
+            44,
+            74,
+            75
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "r-vage/rgthree-comfy",
+        "ver": "777cfaabc6870f4254485137820282165fe0cf66",
+        "randomMax": 1125899906842624,
+        "randomMin": 0,
+        "cnr_id": "rgthree-comfy",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        93688513832180,
+        null,
+        null,
+        null
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 50,
+      "type": "Aspect Ratio (All) [RvTools]",
+      "pos": [
+        -1499,
+        31
+      ],
+      "size": [
+        319,
+        78
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            78
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            79
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "196ca0afe83de722249798dd1aa0d4df87708b59",
+        "Node name for S&R": "Aspect Ratio (All) [RvTools]"
+      },
+      "widgets_values": [
+        "SDXL - 832x1216 (2:3)"
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": "box"
+    },
+    {
+      "id": 3,
+      "type": "KSampler",
+      "pos": [
+        -19,
+        -109
+      ],
+      "size": [
+        329,
+        729
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 67
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 66
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            7
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        147636128529110,
+        "fixed",
+        36,
+        4,
+        "dpmpp_2m",
+        "sgm_uniform",
+        1
+      ],
+      "shape": 1
+    },
+    {
+      "id": 44,
+      "type": "String Multiline [RvTools]",
+      "pos": [
+        -319,
+        201
+      ],
+      "size": [
+        259,
+        199
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": false
+      },
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            54,
+            63
+          ]
+        }
+      ],
+      "title": "Suffix (7)",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "69d500dc99a1a5020b3f315ec4499b20144813c1",
+        "Node name for S&R": "String Multiline [RvTools]",
+        "aux_id": "Rvage0815/ComfyUI-RvTools_v2",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 45,
+      "type": "Prompt Settings [RvTools]",
+      "pos": [
+        -589,
+        -69
+      ],
+      "size": [
+        259,
+        589
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 74
+        }
+      ],
+      "outputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "links": [
+            51,
+            59
+          ]
+        }
+      ],
+      "title": "Prompt Settings (4)",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "cac349590dafec35997fc4aa2a937567a2fa37fe",
+        "Node name for S&R": "Prompt Settings [RvTools]"
+      },
+      "widgets_values": [
+        "Chest Shot(MCU)",
+        "eye-level shot",
+        "Random",
+        "Random",
+        "None",
+        "None",
+        "Random",
+        "Random",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "Random",
+        "Random",
+        "None",
+        "None",
+        "None",
+        0,
+        "fixed"
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    }
+  ],
+  "links": [
+    [
+      1,
+      4,
+      0,
+      3,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      5,
+      0,
+      3,
+      3,
+      "LATENT"
+    ],
+    [
+      7,
+      3,
+      0,
+      8,
+      0,
+      "LATENT"
+    ],
+    [
+      8,
+      4,
+      2,
+      8,
+      1,
+      "VAE"
+    ],
+    [
+      27,
+      8,
+      0,
+      25,
+      0,
+      "IMAGE"
+    ],
+    [
+      31,
+      8,
+      0,
+      21,
+      0,
+      "IMAGE"
+    ],
+    [
+      32,
+      21,
+      0,
+      27,
+      0,
+      "IMAGE"
+    ],
+    [
+      42,
+      47,
+      0,
+      32,
+      1,
+      "STRING"
+    ],
+    [
+      44,
+      34,
+      0,
+      36,
+      0,
+      "INT"
+    ],
+    [
+      48,
+      35,
+      0,
+      40,
+      0,
+      "*"
+    ],
+    [
+      49,
+      36,
+      0,
+      40,
+      1,
+      "*"
+    ],
+    [
+      51,
+      45,
+      0,
+      40,
+      3,
+      "*"
+    ],
+    [
+      52,
+      37,
+      0,
+      40,
+      4,
+      "*"
+    ],
+    [
+      54,
+      44,
+      0,
+      40,
+      6,
+      "*"
+    ],
+    [
+      56,
+      40,
+      0,
+      43,
+      0,
+      "*"
+    ],
+    [
+      57,
+      36,
+      0,
+      46,
+      1,
+      "STRING"
+    ],
+    [
+      59,
+      45,
+      0,
+      46,
+      3,
+      "STRING"
+    ],
+    [
+      60,
+      37,
+      0,
+      46,
+      4,
+      "STRING"
+    ],
+    [
+      61,
+      35,
+      0,
+      47,
+      0,
+      "STRING"
+    ],
+    [
+      63,
+      44,
+      0,
+      47,
+      2,
+      "STRING"
+    ],
+    [
+      64,
+      4,
+      1,
+      32,
+      0,
+      "CLIP"
+    ],
+    [
+      65,
+      4,
+      1,
+      33,
+      0,
+      "CLIP"
+    ],
+    [
+      66,
+      33,
+      0,
+      3,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      67,
+      32,
+      0,
+      3,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      68,
+      47,
+      0,
+      26,
+      0,
+      "*"
+    ],
+    [
+      69,
+      46,
+      0,
+      48,
+      0,
+      "STRING"
+    ],
+    [
+      70,
+      41,
+      0,
+      48,
+      1,
+      "STRING"
+    ],
+    [
+      71,
+      48,
+      0,
+      47,
+      1,
+      "STRING"
+    ],
+    [
+      72,
+      48,
+      0,
+      40,
+      5,
+      "STRING"
+    ],
+    [
+      73,
+      48,
+      1,
+      33,
+      1,
+      "STRING"
+    ],
+    [
+      74,
+      34,
+      0,
+      45,
+      0,
+      "INT"
+    ],
+    [
+      75,
+      34,
+      0,
+      37,
+      0,
+      "INT"
+    ],
+    [
+      76,
+      49,
+      0,
+      46,
+      2,
+      "STRING"
+    ],
+    [
+      77,
+      49,
+      0,
+      40,
+      2,
+      "STRING"
+    ],
+    [
+      78,
+      50,
+      0,
+      5,
+      0,
+      "INT"
+    ],
+    [
+      79,
+      50,
+      1,
+      5,
+      1,
+      "INT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "Prompt",
+      "bounding": [
+        -1149,
+        -139,
+        1098,
+        948
+      ],
+      "color": "#4a4a4a",
+      "font_size": 20,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.922959981770648,
+      "offset": [
+        1414.96947191134,
+        445.50739406756793
+      ]
+    },
+    "workflowRendererVersion": "LG",
+    "frontendVersion": "1.38.13",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

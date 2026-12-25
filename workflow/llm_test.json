@@ -1,0 +1,2522 @@
+{
+  "id": "4b065ec6-ebff-4b02-aaf4-8e55ccc2144f",
+  "revision": 0,
+  "last_node_id": 109,
+  "last_link_id": 189,
+  "nodes": [
+    {
+      "id": 81,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -939,
+        1160
+      ],
+      "size": [
+        210.25,
+        88
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": null
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 134
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "CTE+",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.43",
+        "Node name for S&R": "CLIPTextEncode",
+        "widget_ue_connectable": {
+          "text": true
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 83,
+      "type": "Prompt Environment [RvTools]",
+      "pos": [
+        -119,
+        251
+      ],
+      "size": [
+        259,
+        229
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 135
+        }
+      ],
+      "outputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "links": [
+            140,
+            149
+          ]
+        }
+      ],
+      "title": "Prompt Environment (5)",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "cac349590dafec35997fc4aa2a937567a2fa37fe",
+        "Node name for S&R": "Prompt Environment [RvTools]",
+        "aux_id": "r-vage/ComfyUI-RvTools_v2"
+      },
+      "widgets_values": [
+        "moonlight",
+        "None",
+        "None",
+        "None",
+        "black rose",
+        "transparent background",
+        3938000566925,
+        "fixed"
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 89,
+      "type": "String Multiline [RvTools]",
+      "pos": [
+        -939,
+        251
+      ],
+      "size": [
+        259,
+        229
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": false
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            124,
+            136
+          ]
+        }
+      ],
+      "title": "Prefix (1)",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "69d500dc99a1a5020b3f315ec4499b20144813c1",
+        "Node name for S&R": "String Multiline [RvTools]",
+        "aux_id": "Rvage0815/ComfyUI-RvTools_v2",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "masterpiece, best quality, face, realistic, product_art, solo, stunning beautiful"
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 91,
+      "type": "Prompt Subject [RvTools]",
+      "pos": [
+        -669,
+        251
+      ],
+      "size": [
+        269,
+        589
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 151
+        }
+      ],
+      "outputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "links": [
+            138,
+            147
+          ]
+        }
+      ],
+      "title": "Prompt Subject (3)",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "cac349590dafec35997fc4aa2a937567a2fa37fe",
+        "Node name for S&R": "Prompt Subject [RvTools]",
+        "aux_id": "r-vage/ComfyUI-RvTools_v2"
+      },
+      "widgets_values": [
+        "female embodiment of Slaanesh",
+        "unique ice-inspired humanoid",
+        "None",
+        "None",
+        "None",
+        "looking at viewer",
+        "long, flowing hair shifts like tendrils of smoke",
+        "None",
+        "None",
+        "None",
+        "None",
+        "black sclera",
+        "None",
+        "wing collar",
+        "skin that glimmers like frost",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        0,
+        "fixed"
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 92,
+      "type": "Seed (rgthree)",
+      "pos": [
+        -119,
+        1021
+      ],
+      "size": [
+        259,
+        139
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": false
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "dir": 4,
+          "name": "SEED",
+          "shape": 3,
+          "type": "INT",
+          "slot_index": 0,
+          "links": [
+            135,
+            150,
+            151
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "r-vage/rgthree-comfy",
+        "ver": "777cfaabc6870f4254485137820282165fe0cf66",
+        "randomMax": 1125899906842624,
+        "randomMin": 0,
+        "cnr_id": "rgthree-comfy",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        490632634316335,
+        null,
+        null,
+        null
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 56,
+      "type": "Pipe In Context [RvTools]",
+      "pos": [
+        161,
+        1211
+      ],
+      "size": [
+        189.35000610351562,
+        566
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "base_ctx",
+          "shape": 7,
+          "type": "pipe",
+          "link": null
+        },
+        {
+          "name": "model",
+          "shape": 7,
+          "type": "MODEL",
+          "link": null
+        },
+        {
+          "name": "clip",
+          "shape": 7,
+          "type": "CLIP",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        },
+        {
+          "name": "positive",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "name": "negative",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "name": "latent",
+          "shape": 7,
+          "type": "LATENT",
+          "link": null
+        },
+        {
+          "name": "images",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "image_ref",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "image_pp",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "mask1",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "mask2",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "sampler",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "scheduler",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "steps",
+          "shape": 7,
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "cfg",
+          "shape": 7,
+          "type": "FLOAT",
+          "link": null
+        },
+        {
+          "name": "guidance",
+          "shape": 7,
+          "type": "FLOAT",
+          "link": null
+        },
+        {
+          "name": "seed",
+          "shape": 7,
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "width",
+          "shape": 7,
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "height",
+          "shape": 7,
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "batch_size",
+          "shape": 7,
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "text_pos",
+          "shape": 7,
+          "type": "STRING",
+          "link": 160
+        },
+        {
+          "name": "text_pos_i2p",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "text_neg",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "model_name",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "vae_name",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "lora_names",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "path",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "context",
+          "type": "pipe",
+          "links": [
+            87
+          ]
+        },
+        {
+          "name": "model",
+          "type": "MODEL",
+          "links": []
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "links": []
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "links": []
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": []
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": []
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": null
+        },
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "image_ref",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "image_pp",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "mask1",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "mask2",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "sampler",
+          "type": "*",
+          "links": null
+        },
+        {
+          "name": "scheduler",
+          "type": "*",
+          "links": null
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "guidance",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "name": "batch_size",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "text_pos",
+          "type": "STRING",
+          "links": [
+            179
+          ]
+        },
+        {
+          "name": "text_pos_i2p",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "text_neg",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "model_name",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "vae_name",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "lora_names",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "path",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "ctx",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "64444d003f8d4a98493abbd42d0314eb6521259e",
+        "Node name for S&R": "Pipe In Context [RvTools]",
+        "aux_id": "r-vage/ComfyUI-RvTools_v2",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 97,
+      "type": "ShowText|pysssss",
+      "pos": [
+        501,
+        571
+      ],
+      "size": [
+        289,
+        589
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 182
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "shape": 6,
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "aux_id": "r-vage/ComfyUI-Custom-Scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "ShowText|pysssss",
+        "cnr_id": "comfyui-custom-scripts"
+      },
+      "widgets_values": [
+        "A stunning, hyper-realistic portrait of a woman embodying the dark and sensual essence of Slaanesh. She sits regally, her long, flowing hair cascading down her back like tendrils of smoke, her black sclera eyes gazing directly into the viewer's soul. Her skin is a radiant, porcelain-like complexion, her features accentuated by a dark makeup look that adds to her allure. She wears a white, form-fitting dress that clings to her curves, and her expression is one of naughty, seductive pleasure. Her head is tilted back, her eyes half-closed, and her lips parted in a sensual, moaning whisper. In the background, a full moon casts a soft, ethereal glow, and a black rose blooms beside her, its petals transparent and ghostly. The overall effect is one of cinematic beauty, as if this scene was plucked straight from a documentary on the darker side of human desire."
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 62,
+      "type": "StringTrim",
+      "pos": [
+        551,
+        399
+      ],
+      "size": [
+        210,
+        112
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 26,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "widget": {
+            "name": "string"
+          },
+          "link": 176
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            120,
+            162
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.56",
+        "Node name for S&R": "StringTrim"
+      },
+      "widgets_values": [
+        "",
+        "Both"
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 98,
+      "type": "ShowText|pysssss",
+      "pos": [
+        -1259,
+        575
+      ],
+      "size": [
+        289,
+        589
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 164
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "shape": 6,
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "aux_id": "r-vage/ComfyUI-Custom-Scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "ShowText|pysssss",
+        "cnr_id": "comfyui-custom-scripts"
+      },
+      "widgets_values": [
+        "masterpiece, best quality, face, realistic, product_art, solo, stunning beautiful, cinematic shot,Documentary Photography,realistic hyper-detailed rendering, 32k UHD,purple theme,, female embodiment of Slaanesh,unique ice-inspired humanoid,looking at viewer,long, flowing hair shifts like tendrils of smoke,black sclera,wing collar,, the face of a beautiful woman with fair skin, and long, messy blonde hair. She has green eyes and a dark makeup look that accentuates her features, she wears a white form fitting dress, skin press, her expression is naughty, moaning, half closed eyes, her head is slightly tilted back, she looks seductivly to the viewer, moonlight,black rose,transparent background"
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 102,
+      "type": "ShowText|pysssss",
+      "pos": [
+        821,
+        571
+      ],
+      "size": [
+        289,
+        589
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 177
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "shape": 6,
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "aux_id": "r-vage/ComfyUI-Custom-Scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "ShowText|pysssss",
+        "cnr_id": "comfyui-custom-scripts"
+      },
+      "widgets_values": [
+        "A stunning, hyper-realistic portrait of a woman embodying the dark and sensual essence of Slaanesh. She sits regally, her long, flowing hair cascading down her back like tendrils of smoke, her black sclera eyes gazing directly into the viewer's soul. Her skin is a radiant, porcelain-like complexion, her features accentuated by a dark makeup look that adds to her allure. She wears a white, form-fitting dress that clings to her curves, and her expression is one of naughty, seductive pleasure. Her head is tilted back, her eyes half-closed, and her lips parted in a sensual, moaning whisper. In the background, a full moon casts a soft, ethereal glow, and a black rose blooms beside her, its petals transparent and ghostly. The overall effect is one of cinematic beauty, as if this scene was plucked straight from a documentary on the darker side of human desire."
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 100,
+      "type": "ShowText|pysssss",
+      "pos": [
+        1461,
+        571
+      ],
+      "size": [
+        289,
+        589
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 171
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "shape": 6,
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "aux_id": "r-vage/ComfyUI-Custom-Scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "ShowText|pysssss",
+        "cnr_id": "comfyui-custom-scripts"
+      },
+      "widgets_values": [
+        "A stunning, hyper-realistic portrait of a woman embodying the dark and sensual essence of Slaanesh. She sits regally, her long, flowing hair cascading down her back like tendrils of smoke, her black sclera eyes gazing directly into the viewer's soul. Her skin is a radiant, porcelain-like complexion, her features accentuated by a dark makeup look that adds to her allure. She wears a white, form-fitting dress that clings to her curves, and her expression is one of naughty, seductive pleasure. Her head is tilted back, her eyes half-closed, and her lips parted in a sensual, moaning whisper. In the background, a full moon casts a soft, ethereal glow, and a black rose blooms beside her, its petals transparent and ghostly. The overall effect is one of cinematic beauty, as if this scene was plucked straight from a documentary on the darker side of human desire."
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 103,
+      "type": "ShowText|pysssss",
+      "pos": [
+        1141,
+        571
+      ],
+      "size": [
+        289,
+        589
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 178
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "shape": 6,
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "aux_id": "r-vage/ComfyUI-Custom-Scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "ShowText|pysssss",
+        "cnr_id": "comfyui-custom-scripts"
+      },
+      "widgets_values": [
+        "A stunning, hyper-realistic portrait of a woman embodying the dark and sensual essence of Slaanesh. She sits regally, her long, flowing hair cascading down her back like tendrils of smoke, her black sclera eyes gazing directly into the viewer's soul. Her skin is a radiant, porcelain-like complexion, her features accentuated by a dark makeup look that adds to her allure. She wears a white, form-fitting dress that clings to her curves, and her expression is one of naughty, seductive pleasure. Her head is tilted back, her eyes half-closed, and her lips parted in a sensual, moaning whisper. In the background, a full moon casts a soft, ethereal glow, and a black rose blooms beside her, its petals transparent and ghostly. The overall effect is one of cinematic beauty, as if this scene was plucked straight from a documentary on the darker side of human desire."
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 99,
+      "type": "Replace String [RvTools]",
+      "pos": [
+        1461,
+        251
+      ],
+      "size": [
+        270,
+        106
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 23,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "String",
+          "type": "STRING",
+          "widget": {
+            "name": "String"
+          },
+          "link": 174
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            171,
+            176
+          ]
+        }
+      ],
+      "title": "Replace Last Block",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "eacd1a90d730c5f33c2bdcfe70faa8d523d419fc",
+        "Node name for S&R": "Replace String [RvTools]",
+        "aux_id": "r-vage/ComfyUI-RvTools_v2"
+      },
+      "widgets_values": [
+        "",
+        "(?<=\\n)(?!.*\\n).*",
+        ""
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 61,
+      "type": "Replace String [RvTools]",
+      "pos": [
+        1141,
+        251
+      ],
+      "size": [
+        270,
+        106
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 21,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "String",
+          "type": "STRING",
+          "widget": {
+            "name": "String"
+          },
+          "link": 168
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            174,
+            178
+          ]
+        }
+      ],
+      "title": "Replace Quotes",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "eacd1a90d730c5f33c2bdcfe70faa8d523d419fc",
+        "Node name for S&R": "Replace String [RvTools]",
+        "aux_id": "r-vage/ComfyUI-RvTools_v2"
+      },
+      "widgets_values": [
+        "",
+        "\"",
+        ""
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 60,
+      "type": "Replace String [RvTools]",
+      "pos": [
+        821,
+        251
+      ],
+      "size": [
+        270,
+        106
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 19,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "String",
+          "type": "STRING",
+          "widget": {
+            "name": "String"
+          },
+          "link": 181
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            168,
+            177
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "eacd1a90d730c5f33c2bdcfe70faa8d523d419fc",
+        "Node name for S&R": "Replace String [RvTools]",
+        "aux_id": "r-vage/ComfyUI-RvTools_v2"
+      },
+      "widgets_values": [
+        "",
+        "^.*:",
+        ""
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 104,
+      "type": "MarkdownNote",
+      "pos": [
+        501,
+        -16
+      ],
+      "size": [
+        289,
+        309
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Note: Installation",
+      "properties": {
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "👉🏻 if you don't have llama_cpp installed (ignore the cu124 version it works on 12.8 too):\n\n- python_embeded\\python.exe -m pip install https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.4-cu124/llama_cpp_python-0.3.4-cp312-cp312-win_amd64.whl\n\n👉🏻 install the custom node with the manager or manual:\n- https://github.com/gokayfem/ComfyUI_VLM_nodes?tab=readme-ov-file\n\n👉🏻 download a model and save it to:\n- \"comfyui\\models\\LLavacheckpoints\\gguf\\Lexi-Llama-3-8B-Uncensored_Q4_K_M.gguf\"\n\n👉🏻 download the model from here:\n- https://huggingface.co/Orenguteng/Llama-3-8B-Lexi-Uncensored-GGUF/tree/main"
+      ],
+      "color": "#366ca1",
+      "bgcolor": "#252525",
+      "shape": 1
+    },
+    {
+      "id": 105,
+      "type": "Smart Language Model Loader v2 [Eclipse]",
+      "pos": [
+        171,
+        251
+      ],
+      "size": [
+        289,
+        415
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "text",
+          "shape": 7,
+          "type": "STRING",
+          "link": 179
+        },
+        {
+          "name": "pipe_opt",
+          "shape": 7,
+          "type": "SMARTLM_ADVANCED_PIPE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "links": [
+            181,
+            182
+          ]
+        },
+        {
+          "name": "data",
+          "type": "JSON",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyUI_SmartLML",
+        "ver": "090b1f558ae11c6348e89f9d21bbff15062d3ffa",
+        "Node name for S&R": "Smart Language Model Loader v2 [Eclipse]"
+      },
+      "widgets_values": [
+        "Lexi-Llama-3-8B-Uncensored-Q4_K_M",
+        "LLM (Text-Only)",
+        "GGUF (llama-cpp-python)",
+        "Local",
+        "Lexi-Llama-3-8B-Uncensored-Q4_K_M/Lexi-Llama-3-8B-Uncensored-Q4_K_M.gguf",
+        "https://huggingface.co/bartowski/Lexi-Llama-3-8B-Uncensored-GGUF/resolve/main/Lexi-Llama-3-8B-Uncensored-Q4_K_M.gguf",
+        "Lexi-Llama-3-8B-Uncensored-Q4_K_M/Lexi-Llama-3-8B-Uncensored-Q4_K_M.gguf",
+        "Local",
+        "",
+        "",
+        "",
+        "Auto (Best for VRAM)",
+        "auto",
+        true,
+        true,
+        false,
+        2,
+        "Tags to Natural Language",
+        "Tags to Natural Language",
+        "Expand Text",
+        "Expand Text",
+        0.8,
+        0.5,
+        "",
+        8192,
+        1024,
+        true,
+        false,
+        122654198531963,
+        "",
+        "",
+        ""
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": "box"
+    },
+    {
+      "id": 90,
+      "type": "Prompt Settings [RvTools]",
+      "pos": [
+        -939,
+        531
+      ],
+      "size": [
+        259,
+        589
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 150
+        }
+      ],
+      "outputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "links": [
+            137,
+            145
+          ]
+        }
+      ],
+      "title": "Prompt Settings (2)",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "cac349590dafec35997fc4aa2a937567a2fa37fe",
+        "Node name for S&R": "Prompt Settings [RvTools]",
+        "aux_id": "r-vage/ComfyUI-RvTools_v2"
+      },
+      "widgets_values": [
+        "cinematic shot",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "Documentary Photography",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "realistic hyper-detailed rendering, 32k UHD",
+        "purple theme",
+        -1028250358549686,
+        "fixed"
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 84,
+      "type": "String Multiline [RvTools]",
+      "pos": [
+        -119,
+        781
+      ],
+      "size": [
+        259,
+        189
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            184
+          ]
+        }
+      ],
+      "title": "Negative Prompt",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "69d500dc99a1a5020b3f315ec4499b20144813c1",
+        "Node name for S&R": "String Multiline [RvTools]",
+        "aux_id": "Rvage0815/ComfyUI-RvTools_v2",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "bad quality, worst quality, lowres, jpeg artifacts, bad anatomy, bad hands, bad proportions, mutated, deformed, deformed hands, multiple views, signature, watermark, copyright, text, censored, ugly, broken, 5fingers"
+      ],
+      "color": "#841e1e",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 87,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -768,
+        1160
+      ],
+      "size": [
+        210,
+        88
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": null
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 186
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "CTE-",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.43",
+        "Node name for S&R": "CLIPTextEncode",
+        "widget_ue_connectable": {
+          "text": true
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 85,
+      "type": "String Multiline [RvTools]",
+      "pos": [
+        -119,
+        521
+      ],
+      "size": [
+        259,
+        219
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": false
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            126,
+            142
+          ]
+        }
+      ],
+      "title": "Suffix (7)",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "69d500dc99a1a5020b3f315ec4499b20144813c1",
+        "Node name for S&R": "String Multiline [RvTools]",
+        "aux_id": "Rvage0815/ComfyUI-RvTools_v2",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 86,
+      "type": "Node Collector (rgthree)",
+      "pos": [
+        -629,
+        1071
+      ],
+      "size": [
+        191.66665649414062,
+        186
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "Prefix (1)",
+          "type": "*",
+          "link": 136
+        },
+        {
+          "dir": 3,
+          "name": "Prompt Settings (2)",
+          "type": "*",
+          "link": 137
+        },
+        {
+          "dir": 3,
+          "name": "Prompt Subject (3)",
+          "type": "*",
+          "link": 138
+        },
+        {
+          "dir": 3,
+          "name": "Wildcard Processor",
+          "type": "*",
+          "link": 189
+        },
+        {
+          "dir": 3,
+          "name": "Prompt Environment (5)",
+          "type": "*",
+          "link": 140
+        },
+        {
+          "dir": 3,
+          "name": "Prompt Styler",
+          "type": "*",
+          "link": 187
+        },
+        {
+          "dir": 3,
+          "name": "Suffix (7)",
+          "type": "*",
+          "link": 142
+        },
+        {
+          "dir": 3,
+          "name": "",
+          "type": "*",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "dir": 4,
+          "name": "Output",
+          "type": "*",
+          "slot_index": 0,
+          "links": [
+            153
+          ]
+        }
+      ],
+      "title": "nodes",
+      "properties": {
+        "widget_ue_connectable": {}
+      },
+      "color": "#21a57a",
+      "bgcolor": "#0d9166",
+      "shape": 1
+    },
+    {
+      "id": 108,
+      "type": "Prompt Styler [Eclipse]",
+      "pos": [
+        -389,
+        890
+      ],
+      "size": [
+        259,
+        270
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text_positive",
+          "type": "STRING",
+          "link": 183
+        },
+        {
+          "name": "text_negative",
+          "shape": 7,
+          "type": "STRING",
+          "link": 184
+        }
+      ],
+      "outputs": [
+        {
+          "name": "text_positive",
+          "type": "STRING",
+          "links": [
+            185,
+            187
+          ]
+        },
+        {
+          "name": "text_negative",
+          "type": "STRING",
+          "links": [
+            186
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyUI_Eclipse",
+        "ver": "329025a012f4796e8d887fb222566f7113992509",
+        "Node name for S&R": "Prompt Styler [Eclipse]"
+      },
+      "widgets_values": [
+        "tag_based",
+        "base",
+        0,
+        false,
+        3,
+        true,
+        true,
+        false
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": "box"
+    },
+    {
+      "id": 94,
+      "type": "Fast Bypasser (rgthree)",
+      "pos": [
+        -669,
+        958
+      ],
+      "size": [
+        269,
+        202
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "label": " ",
+          "name": "Prefix (1)",
+          "type": "*",
+          "link": 153
+        },
+        {
+          "dir": 3,
+          "label": " ",
+          "name": "",
+          "type": "*",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "dir": 4,
+          "label": " ",
+          "name": "OPT_CONNECTION",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Fast Bypasser",
+      "properties": {
+        "toggleRestriction": "default",
+        "widget_ue_connectable": {},
+        "collapse_connections": true
+      },
+      "color": "#366ca1",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    },
+    {
+      "id": 88,
+      "type": "Merge Strings v2 (Large) [RvTools]",
+      "pos": [
+        -669,
+        881
+      ],
+      "size": [
+        210,
+        238
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "string_1",
+          "shape": 7,
+          "type": "STRING",
+          "link": 145
+        },
+        {
+          "name": "string_2",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_3",
+          "shape": 7,
+          "type": "STRING",
+          "link": 147
+        },
+        {
+          "name": "string_4",
+          "shape": 7,
+          "type": "STRING",
+          "link": 188
+        },
+        {
+          "name": "string_5",
+          "shape": 7,
+          "type": "STRING",
+          "link": 149
+        },
+        {
+          "name": "string_6",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_7",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_8",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_9",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_10",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "links": [
+            183
+          ]
+        }
+      ],
+      "title": "Concat Prompts",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "bc352e4e79494e5fdfeca71e1128ffb73a760ca1",
+        "Node name for S&R": "Merge Strings v2 (Large) [RvTools]",
+        "aux_id": "r-vage/ComfyUI-RvTools_v2"
+      },
+      "widgets_values": [
+        ", "
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 79,
+      "type": "Merge Strings v2 [RvTools]",
+      "pos": [
+        -669,
+        911
+      ],
+      "size": [
+        210,
+        138
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "string_1",
+          "shape": 7,
+          "type": "STRING",
+          "link": 124
+        },
+        {
+          "name": "string_2",
+          "shape": 7,
+          "type": "STRING",
+          "link": 185
+        },
+        {
+          "name": "string_3",
+          "shape": 7,
+          "type": "STRING",
+          "link": 126
+        },
+        {
+          "name": "string_4",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "string_5",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "links": [
+            134,
+            160,
+            164
+          ]
+        }
+      ],
+      "title": "Add Pre/Appendix",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "06c6018870c8ce853f40313f8fac888c7a5f2c98",
+        "Node name for S&R": "Merge Strings v2 [RvTools]",
+        "aux_id": "r-vage/ComfyUI-RvTools_v2",
+        "widget_ue_connectable": {
+          "Delimiter": true
+        }
+      },
+      "widgets_values": [
+        ", "
+      ],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 109,
+      "type": "Wildcard Processor [Eclipse]",
+      "pos": [
+        -389,
+        251
+      ],
+      "size": [
+        259,
+        589
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "processed_text",
+          "type": "STRING",
+          "links": [
+            188,
+            189
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyUI_Eclipse",
+        "ver": "329025a012f4796e8d887fb222566f7113992509",
+        "Node name for S&R": "Wildcard Processor [Eclipse]"
+      },
+      "widgets_values": [
+        "the face of a beautiful woman with fair skin, and long, {straight|messy|wavy} {blonde|white|red|black} hair. She has {blue|green|grey|brown} eyes and a {subtle tasteful|dark} makeup look that accentuates her features, she wears a {red|white|black|pink} form fitting {dress|suit|bikini|lace underwear}, skin press, her expression is naughty, moaning, half closed eyes, her head is slightly tilted back, she looks seductivly to the viewer",
+        "the face of a beautiful woman with fair skin, and long, messy blonde hair. She has green eyes and a dark makeup look that accentuates her features, she wears a white form fitting dress, skin press, her expression is naughty, moaning, half closed eyes, her head is slightly tilted back, she looks seductivly to the viewer",
+        "populate",
+        "Select a Wildcard",
+        123436446528842,
+        "",
+        "",
+        ""
+      ],
+      "color": "#007d52",
+      "bgcolor": "#3a3a3a",
+      "shape": "box"
+    },
+    {
+      "id": 57,
+      "type": "Pipe In Context [RvTools]",
+      "pos": [
+        396,
+        1211
+      ],
+      "size": [
+        189.35000610351562,
+        566
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 27,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "base_ctx",
+          "shape": 7,
+          "type": "pipe",
+          "link": 87
+        },
+        {
+          "name": "model",
+          "shape": 7,
+          "type": "MODEL",
+          "link": null
+        },
+        {
+          "name": "clip",
+          "shape": 7,
+          "type": "CLIP",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        },
+        {
+          "name": "positive",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "name": "negative",
+          "shape": 7,
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "name": "latent",
+          "shape": 7,
+          "type": "LATENT",
+          "link": null
+        },
+        {
+          "name": "images",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "image_ref",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "image_pp",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "mask1",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "mask2",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "sampler",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "scheduler",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "steps",
+          "shape": 7,
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "cfg",
+          "shape": 7,
+          "type": "FLOAT",
+          "link": null
+        },
+        {
+          "name": "guidance",
+          "shape": 7,
+          "type": "FLOAT",
+          "link": null
+        },
+        {
+          "name": "seed",
+          "shape": 7,
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "width",
+          "shape": 7,
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "height",
+          "shape": 7,
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "batch_size",
+          "shape": 7,
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "text_pos",
+          "shape": 7,
+          "type": "STRING",
+          "link": 120
+        },
+        {
+          "name": "text_pos_i2p",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "text_neg",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "model_name",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "vae_name",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "lora_names",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "path",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "context",
+          "type": "pipe",
+          "links": []
+        },
+        {
+          "name": "model",
+          "type": "MODEL",
+          "links": []
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "links": []
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "links": []
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": []
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": []
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": null
+        },
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "image_ref",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "image_pp",
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "name": "mask1",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "mask2",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "sampler",
+          "type": "*",
+          "links": null
+        },
+        {
+          "name": "scheduler",
+          "type": "*",
+          "links": null
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "guidance",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "name": "batch_size",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "text_pos",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "text_pos_i2p",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "name": "text_neg",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "model_name",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "vae_name",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "lora_names",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "path",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "ctx",
+      "properties": {
+        "cnr_id": "comfyui-rvtools_v2",
+        "ver": "64444d003f8d4a98493abbd42d0314eb6521259e",
+        "Node name for S&R": "Pipe In Context [RvTools]",
+        "aux_id": "r-vage/ComfyUI-RvTools_v2",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [],
+      "color": "#141414",
+      "bgcolor": "#000000",
+      "shape": 1
+    },
+    {
+      "id": 96,
+      "type": "ShowText|pysssss",
+      "pos": [
+        171,
+        721
+      ],
+      "size": [
+        289,
+        439
+      ],
+      "flags": {},
+      "order": 28,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 162
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "shape": 6,
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "aux_id": "r-vage/ComfyUI-Custom-Scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "ShowText|pysssss",
+        "cnr_id": "comfyui-custom-scripts"
+      },
+      "widgets_values": [
+        "A stunning, hyper-realistic portrait of a woman embodying the dark and sensual essence of Slaanesh. She sits regally, her long, flowing hair cascading down her back like tendrils of smoke, her black sclera eyes gazing directly into the viewer's soul. Her skin is a radiant, porcelain-like complexion, her features accentuated by a dark makeup look that adds to her allure. She wears a white, form-fitting dress that clings to her curves, and her expression is one of naughty, seductive pleasure. Her head is tilted back, her eyes half-closed, and her lips parted in a sensual, moaning whisper. In the background, a full moon casts a soft, ethereal glow, and a black rose blooms beside her, its petals transparent and ghostly. The overall effect is one of cinematic beauty, as if this scene was plucked straight from a documentary on the darker side of human desire."
+      ],
+      "color": "#4e4e4e",
+      "bgcolor": "#3a3a3a",
+      "shape": 1
+    }
+  ],
+  "links": [
+    [
+      87,
+      56,
+      0,
+      57,
+      0,
+      "pipe"
+    ],
+    [
+      120,
+      62,
+      0,
+      57,
+      21,
+      "STRING"
+    ],
+    [
+      124,
+      89,
+      0,
+      79,
+      0,
+      "STRING"
+    ],
+    [
+      126,
+      85,
+      0,
+      79,
+      2,
+      "STRING"
+    ],
+    [
+      134,
+      79,
+      0,
+      81,
+      1,
+      "STRING"
+    ],
+    [
+      135,
+      92,
+      0,
+      83,
+      0,
+      "INT"
+    ],
+    [
+      136,
+      89,
+      0,
+      86,
+      0,
+      "*"
+    ],
+    [
+      137,
+      90,
+      0,
+      86,
+      1,
+      "*"
+    ],
+    [
+      138,
+      91,
+      0,
+      86,
+      2,
+      "*"
+    ],
+    [
+      140,
+      83,
+      0,
+      86,
+      4,
+      "*"
+    ],
+    [
+      142,
+      85,
+      0,
+      86,
+      6,
+      "*"
+    ],
+    [
+      145,
+      90,
+      0,
+      88,
+      0,
+      "STRING"
+    ],
+    [
+      147,
+      91,
+      0,
+      88,
+      2,
+      "STRING"
+    ],
+    [
+      149,
+      83,
+      0,
+      88,
+      4,
+      "STRING"
+    ],
+    [
+      150,
+      92,
+      0,
+      90,
+      0,
+      "INT"
+    ],
+    [
+      151,
+      92,
+      0,
+      91,
+      0,
+      "INT"
+    ],
+    [
+      153,
+      86,
+      0,
+      94,
+      0,
+      "*"
+    ],
+    [
+      160,
+      79,
+      0,
+      56,
+      21,
+      "STRING"
+    ],
+    [
+      162,
+      62,
+      0,
+      96,
+      0,
+      "STRING"
+    ],
+    [
+      164,
+      79,
+      0,
+      98,
+      0,
+      "STRING"
+    ],
+    [
+      168,
+      60,
+      0,
+      61,
+      0,
+      "STRING"
+    ],
+    [
+      171,
+      99,
+      0,
+      100,
+      0,
+      "STRING"
+    ],
+    [
+      174,
+      61,
+      0,
+      99,
+      0,
+      "STRING"
+    ],
+    [
+      176,
+      99,
+      0,
+      62,
+      0,
+      "STRING"
+    ],
+    [
+      177,
+      60,
+      0,
+      102,
+      0,
+      "STRING"
+    ],
+    [
+      178,
+      61,
+      0,
+      103,
+      0,
+      "STRING"
+    ],
+    [
+      179,
+      56,
+      21,
+      105,
+      1,
+      "STRING"
+    ],
+    [
+      181,
+      105,
+      1,
+      60,
+      0,
+      "STRING"
+    ],
+    [
+      182,
+      105,
+      1,
+      97,
+      0,
+      "STRING"
+    ],
+    [
+      183,
+      88,
+      0,
+      108,
+      0,
+      "STRING"
+    ],
+    [
+      184,
+      84,
+      0,
+      108,
+      1,
+      "STRING"
+    ],
+    [
+      185,
+      108,
+      0,
+      79,
+      1,
+      "STRING"
+    ],
+    [
+      186,
+      108,
+      1,
+      87,
+      1,
+      "STRING"
+    ],
+    [
+      187,
+      108,
+      0,
+      86,
+      5,
+      "STRING"
+    ],
+    [
+      188,
+      109,
+      0,
+      88,
+      3,
+      "STRING"
+    ],
+    [
+      189,
+      109,
+      0,
+      86,
+      3,
+      "STRING"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 2,
+      "title": "Tags to natural Language",
+      "bounding": [
+        161,
+        181,
+        308,
+        988
+      ],
+      "color": "#4a4a4a",
+      "font_size": 20,
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "Prompt",
+      "bounding": [
+        -949,
+        181,
+        1098,
+        988
+      ],
+      "color": "#4a4a4a",
+      "font_size": 20,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.6303940863128568,
+      "offset": [
+        1647.5069067911188,
+        570.0198587169735
+      ]
+    },
+    "workflowRendererVersion": "LG",
+    "frontendVersion": "1.38.13",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
